@@ -44,7 +44,20 @@ git clone https://github.com/Drayjr18/Student-Management-System.git
 
 ---
 ## Application Preview
+### Login Screen
+<img width="875" height="663" alt="Screenshot 2026-02-23 071552" src="https://github.com/user-attachments/assets/709da5d1-b889-4228-bf26-9e748726000d" />
 
+### Admin Panel
+<img width="681" height="523" alt="Screenshot 2026-02-23 071615" src="https://github.com/user-attachments/assets/332bde8c-cdbd-46e9-a81d-d3dd11eab8b8" />
+
+### Student Records
+<img width="1320" height="915" alt="Screenshot 2026-02-23 071629" src="https://github.com/user-attachments/assets/51eb07ee-fb8e-4aa0-bf69-26c51f42367b" />
+
+### Dashboard Analytics
+<img width="1465" height="820" alt="Screenshot 2026-02-23 071708" src="https://github.com/user-attachments/assets/fa3a2fe8-65ce-4a9d-89b0-12ff175e301f" />
+
+### Reports Section
+<img width="752" height="609" alt="Screenshot 2026-02-23 071649" src="https://github.com/user-attachments/assets/d570f355-c182-48c9-85e3-6bcd3aa8c299" />
 
 ## Academic Purpose
 This project was developed as part of coursework to demonstrate practical software development skills using JavaFX and Maven.
