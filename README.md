@@ -50,8 +50,14 @@ git clone https://github.com/Drayjr18/Student-Management-System.git
 ### Admin Panel
 <img width="681" height="523" alt="Screenshot 2026-02-23 071615" src="https://github.com/user-attachments/assets/332bde8c-cdbd-46e9-a81d-d3dd11eab8b8" />
 
+### Lecturer Panel
+<img width="676" height="524" alt="Screenshot 2026-02-23 071811" src="https://github.com/user-attachments/assets/6c224d78-f446-436b-84ab-183a38db4237" />
+
 ### Student Records
 <img width="1320" height="915" alt="Screenshot 2026-02-23 071629" src="https://github.com/user-attachments/assets/51eb07ee-fb8e-4aa0-bf69-26c51f42367b" />
+
+### System Settings
+<img width="1236" height="776" alt="Screenshot 2026-02-23 071735" src="https://github.com/user-attachments/assets/f97f37fb-f2b3-4cd7-a570-e955ab854aed" />
 
 ### Dashboard Analytics
 <img width="1465" height="820" alt="Screenshot 2026-02-23 071708" src="https://github.com/user-attachments/assets/fa3a2fe8-65ce-4a9d-89b0-12ff175e301f" />
